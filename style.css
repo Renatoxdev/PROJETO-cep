@@ -1,0 +1,25 @@
+* {
+padding:0;
+margin:0;
+vertical-align:baseline;
+list-style:none;
+border:0
+}
+
+
+body{
+background-color: #4242aa;
+}
+
+.caixa{
+      width: 80%;
+      max-width: 1000px;
+      margin: 0 auto; 
+      margin-top: 50px;
+      padding: 20px; 
+      border: 10px solid #0a157a;
+      background-color: #e7e1e1; 
+      justify-items: center;
+      border-radius: 50px;
+    
+}
